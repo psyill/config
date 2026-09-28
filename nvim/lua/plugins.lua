@@ -1,17 +1,15 @@
-require('packer').startup(function(use)
-  -- Packer can manage itself
-  use 'wbthomason/packer.nvim'
+local github = function(repository_name) return 'https://github.com/' .. repository_name end
+vim.pack.add({
+  github('equalsraf/neovim-gui-shim'), -- Support for Neovim-Qt GUI features.
 
-  use 'equalsraf/neovim-gui-shim' -- Support for Neovim-Qt GUI features.
-
-  use 'neovim/nvim-lspconfig' -- Configurations for Nvim LSP
+  github('neovim/nvim-lspconfig'), -- Configurations for Nvim LSP
 
   -- The nvim-cmp autocompleter, with some sources.
-  use 'hrsh7th/cmp-nvim-lsp' -- Neovim's LSP as a source.
-  use 'hrsh7th/cmp-buffer' -- Searches the current buffer.
-  use 'hrsh7th/cmp-path' -- File paths as sources.
-  use 'hrsh7th/nvim-cmp' -- Nvim-Cmp autocompleter
-end)
+  github('hrsh7th/cmp-nvim-lsp'), -- Neovim's LSP as a source.
+  github('hrsh7th/cmp-buffer'), -- Searches the current buffer.
+  github('hrsh7th/cmp-path'), -- File paths as sources.
+  github('hrsh7th/nvim-cmp'), -- Nvim-Cmp autocompleter
+})
 
 -- Configure the nvim-cmp autocompleter.
 local cmp = require('cmp')
