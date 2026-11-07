@@ -211,16 +211,18 @@ client.placeholder      #000000 #0c0c0c    #afeeee #000000   #0c0c0c
 client.background       #e0e0e0
 
 output eDP-1 {
-  pos 1920 0
+  # This is a 1920x1080 monitor.
+  pos 2560 0
   background ~/gfx/photos_2025/20250410\ Alf\ och\ Ragnar\ i\ Flygfältsparken.jpg fill
 }
 
-output HDMI-A-1 {
+output "Xiaomi Corporation Mi Monitor 5745710096015" {
+  # This is a 2560x1440 monitor.
   pos 0 0
   background ~/download/römö\ strand.jpg fill
 }
 output DP-1 {
-  pos 3840 0
+  pos 4480 0
 }
 
 exec dbus-update-activation-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP XDG_SESSION_TYPE
