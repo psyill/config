@@ -38,4 +38,9 @@ vim.g.netrw_hide = 0
 vim.g.netrw_liststyle = 1
 
 vim.cmd.colorscheme('neopro')
+vim.diagnostic.config({
+  virtual_lines = {
+    current_line = true,
+  },
+})
 vim.lsp.document_color.enable(true, nil, { style = 'virtual' })
