@@ -9,6 +9,20 @@ vim.pack.add({
   github('hrsh7th/cmp-buffer'), -- Searches the current buffer.
   github('hrsh7th/cmp-path'), -- File paths as sources.
   github('hrsh7th/nvim-cmp'), -- Nvim-Cmp autocompleter
+
+  -- CopilotChat for Neovim
+  github('nvim-lua/plenary.nvim'),
+  github('CopilotC-Nvim/CopilotChat.nvim'),
+})
+
+require('CopilotChat').setup({
+  model = 'auto',
+  headers = {
+    user = '🤓→',
+    assistant = '🤡→',
+    tool = '🔧→',
+  },
+  auto_fold = true,
 })
 
 -- Configure the nvim-cmp autocompleter.
