@@ -31,3 +31,5 @@
   allow = always
 [pull]
   ff = only
+[init]
+  defaultBranch = overlord
