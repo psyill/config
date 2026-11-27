@@ -13,6 +13,8 @@ vim.pack.add({
   -- CopilotChat for Neovim
   github('nvim-lua/plenary.nvim'),
   github('CopilotC-Nvim/CopilotChat.nvim'),
+
+  'file:///home/hans/code/lua/neovim-emoji',
 })
 
 require('CopilotChat').setup({
@@ -41,6 +43,7 @@ cmp.setup {
     { name = 'nvim_lsp' },
     { name = 'buffer' },
     { name = 'path' },
+    { name = 'emoji' },
   }
 }
 
