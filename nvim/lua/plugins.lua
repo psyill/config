@@ -24,6 +24,11 @@ require('CopilotChat').setup({
     assistant = '🤡→',
     tool = '🔧→',
   },
+  trusted_tools = {
+    'file',
+    'glob',
+    'grep',
+  },
   auto_fold = true,
 })
 
